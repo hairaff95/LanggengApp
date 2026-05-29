@@ -1,16 +1,13 @@
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
-import {
-  Plus, ArrowDownLeft, Receipt, X, ShoppingCart,
-  ArrowUpRight, Wallet, RotateCcw
-} from 'lucide-react';
+import { Plus, ArrowDownLeft, Receipt } from 'lucide-react';
 import { useTransaksiStore } from '@/store/transaksiStore';
 import { formatRupiah, formatTanggal } from '@/lib/utils';
 import { cn } from '@/lib/utils';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useIsMobile } from '@/lib/useIsMobile';
-import { useRouter } from 'next/navigation';
+
 
 // ─── FAB expand actions ────────────────────────────────────────────────────────
 const FAB_ACTIONS = [
@@ -32,7 +29,6 @@ const FAB_ACTIONS = [
 function MobileTransaksiScreen() {
   const { fakturList, uangMasukList } = useTransaksiStore();
   const [fabOpen, setFabOpen] = useState(false);
-  const router = useRouter();
 
   const hasData = fakturList.length > 0 || uangMasukList.length > 0;
 

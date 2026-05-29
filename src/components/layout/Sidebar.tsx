@@ -5,9 +5,9 @@ import { usePathname } from 'next/navigation';
 import {
   LayoutDashboard, Users, Package, FileText, ArrowDownLeft,
   ArrowUpRight, Wallet, BarChart2, UserCog, Upload, Wrench,
-  HelpCircle, PlayCircle, Sparkles, ChevronDown, ChevronRight,
+  HelpCircle, PlayCircle, Sparkles, ChevronDown,
   X, Receipt, SendHorizontal, RotateCcw, ShoppingCart, DollarSign,
-  PlusCircle, ChevronsLeft, ChevronsRight, CreditCard, Bell,
+  ChevronsLeft, ChevronsRight, CreditCard, Bell,
   StickyNote, Barcode, Image, LayoutGrid
 } from 'lucide-react';
 import { cn } from '@/lib/utils';

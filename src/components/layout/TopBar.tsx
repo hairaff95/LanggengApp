@@ -5,7 +5,7 @@ import { useRouter, usePathname } from 'next/navigation';
 import {
   Menu, Search, Bell, Sun, Moon, Settings, LogOut, Calendar,
   Receipt, ShoppingCart, ArrowDownLeft, ArrowUpRight, RotateCcw,
-  FileText, CreditCard, Package, UserPlus, X, Command
+  FileText, CreditCard, Package, UserPlus, X
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { usePreferencesStore } from '@/store/preferencesStore';
@@ -269,17 +269,6 @@ export function TopBar({ onMenuClick, onDesktopMenuClick, sidebarCollapsed }: To
       }
       // ⌥ shortcut keys
       if (e.altKey && !paletteOpen) {
-        const altMap: Record<string, string> = {
-          s: '/penjualan/faktur/baru',
-          p: '/pembelian/tagihan/baru',
-          c: '/penjualan/retur/baru',
-          d: '/pembelian/retur/baru',
-          q: '/penjualan/penawaran/baru',
-          e: '/pengeluaran/baru',
-          m: '/inventaris/tambah',
-        };
-        // Navigation handled by individual key listeners on those pages;
-        // for routes we just open palette and let user choose
       }
     };
     window.addEventListener('keydown', handler);
